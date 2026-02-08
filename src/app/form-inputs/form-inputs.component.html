@@ -1,0 +1,40 @@
+<h2>Material Input Fields</h2>
+
+<mat-form-field appearance="outline">
+    <mat-label>First Name</mat-label>
+    <input type="text" [(ngModel)]="firstName" matInput placeholder="Enter your First name"/>
+</mat-form-field>
+
+<mat-form-field appearance="fill">
+    <mat-label>Last Name</mat-label>
+    <input type="text" [(ngModel)]="lastName" matInput placeholder="Enter your Last name"/>
+</mat-form-field>
+
+<mat-form-field appearance="outline">
+    <mat-label>Message</mat-label>
+    <textarea type="text" [(ngModel)]="message" matInput placeholder="Enter your message">
+
+    </textarea>
+</mat-form-field>
+
+<p>Full Name : {{firstName}} {{lastName}}</p>
+<p>Message : {{message}}</p>
+
+<h2>Material Radio and Selection Inputs:</h2>
+<label>Select Your Gender</label>
+<mat-radio-group [(ngModel)]="gender">
+    <mat-radio-button value="male">Male</mat-radio-button>
+    <mat-radio-button value="female">Female</mat-radio-button>
+</mat-radio-group>
+<mat-form-field>
+    <mat-label>Select Course</mat-label>
+    <mat-select [(ngModel)]="course">
+        <mat-option>Please Select</mat-option>        
+        <mat-option value="Spring Boot">Spring Boot</mat-option> 
+        <mat-option value="Angular">Angular</mat-option> 
+        <mat-option value="Kotlin">Kotlin</mat-option>
+    </mat-select>
+</mat-form-field>
+
+<p>Gender: {{gender}}</p>
+<p>Course: {{course}}</p>
